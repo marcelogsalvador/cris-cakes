@@ -128,30 +128,30 @@
           }
         ],
         "servesCuisine": "Confeitaria Artesanal, Bolos Decorados, Brigadeiros",
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
+        "hasMenu": {
+          "@type": "Menu",
           "name": "Cardápio Cris Cakes",
-          "itemListElement": [
+          "hasMenuSection": [
             {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Bolos decorados de aniversário e comemorações sob encomenda"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Doces finos e brigadeiros artesanais sob encomenda"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Bolos no pote e bolos caseiros artesanais"
-              }
+              "@type": "MenuSection",
+              "name": "Encomendas artesanais",
+              "hasMenuItem": [
+                {
+                  "@type": "MenuItem",
+                  "name": "Bolos decorados de aniversário e comemorações sob encomenda",
+                  "description": "Bolos feitos sob medida com massa leve, recheio cremoso e cobertura em chantininho."
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Doces finos e brigadeiros artesanais sob encomenda",
+                  "description": "Brigadeiros cremosos enrolados à mão, caixas para presente e centos para festas."
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Bolos no pote e bolos caseiros artesanais",
+                  "description": "Bolos no pote individuais, bolos caseiros e mini bolos feitos na hora."
+                }
+              ]
             }
           ]
         }
