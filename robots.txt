@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cris-cakes-ruby.vercel.app/sitemap.xml
+Sitemap: https://criscakes.store/sitemap.xml
