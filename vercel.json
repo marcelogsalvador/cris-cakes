@@ -1,25 +1,25 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "cris-cakes-ruby.vercel.app"
         }
       ],
-      "destination": "https://criscakes.store/:path*",
+      "destination": "https://criscakes.store/$1",
       "statusCode": 301
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.criscakes.store"
         }
       ],
-      "destination": "https://criscakes.store/:path*",
+      "destination": "https://criscakes.store/$1",
       "statusCode": 301
     }
   ],
